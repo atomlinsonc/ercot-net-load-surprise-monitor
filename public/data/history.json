@@ -1,22 +1,5 @@
 [
   {
-    "generatedAt": "2026-08-13T21:58:39.718Z",
-    "timestamp": "2026-08-13T16:00:00-05:00",
-    "hourEnding": 16,
-    "netLoadSurprise": -393,
-    "forecastNetLoad": 39945,
-    "actualNetLoad": 39553,
-    "loadSurprise": -1534,
-    "windMissTightness": 986,
-    "solarMissTightness": 156,
-    "rtPrice": 20.85,
-    "daPrice": 25.02,
-    "priceSpread": -4.17,
-    "reserveMargin": 28627,
-    "riskLabel": "Normal",
-    "riskScore": 0
-  },
-  {
     "generatedAt": "2026-08-13T22:36:36.799Z",
     "timestamp": "2026-08-13T16:00:00-05:00",
     "hourEnding": 16,
@@ -16998,5 +16981,22 @@
     "reserveMargin": 28518,
     "riskLabel": "Watch",
     "riskScore": 3
+  },
+  {
+    "generatedAt": "2026-11-29T21:23:07.097Z",
+    "timestamp": "2026-11-29T14:00:00-06:00",
+    "hourEnding": 14,
+    "netLoadSurprise": 14276,
+    "forecastNetLoad": -577,
+    "actualNetLoad": 13699,
+    "loadSurprise": 28,
+    "windMissTightness": 5756,
+    "solarMissTightness": 8492,
+    "rtPrice": -15.51,
+    "daPrice": 1.27,
+    "priceSpread": -16.78,
+    "reserveMargin": 45276,
+    "riskLabel": "Tight",
+    "riskScore": 4
   }
 ]

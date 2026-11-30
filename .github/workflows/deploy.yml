@@ -1,9 +1,6 @@
 name: Deploy saved ERCOT snapshot
 
 on:
-  push:
-    branches: [main]
-    paths: [src/main.tsx]
   workflow_dispatch:
 
 permissions:

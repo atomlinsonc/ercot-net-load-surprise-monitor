@@ -228,8 +228,6 @@ function Dashboard() {
 
   React.useEffect(() => {
     load();
-    const id = window.setInterval(load, 5 * 60 * 1000);
-    return () => window.clearInterval(id);
   }, [load]);
 
   if (!data) {
@@ -239,7 +237,7 @@ function Dashboard() {
           <Database size={28} />
           <h1>ERCOT Net Load Surprise Monitor</h1>
           <p>{error ? `Data load failed: ${error}` : "Loading ERCOT snapshot..."}</p>
-          <button type="button" onClick={load}>
+          <button type="button" onClick={load} disabled={loading}>
             <RefreshCcw size={16} /> Retry
           </button>
         </section>
@@ -260,15 +258,11 @@ function Dashboard() {
     <main className="shell">
       <header className="topbar">
         <div>
-          <p className="eyebrow">Live ERCOT trading support</p>
+          <p className="eyebrow">Data updates paused</p>
           <h1>ERCOT Net Load Surprise Monitor</h1>
         </div>
         <div className="topbar-actions">
           <RiskBadge label={data.summary.riskLabel} />
-          <button type="button" onClick={load} disabled={loading} title="Refresh snapshot">
-            <RefreshCcw size={16} />
-            Refresh
-          </button>
         </div>
       </header>
 
@@ -289,8 +283,6 @@ function Dashboard() {
           Source {data.sourceStatus}
         </span>
       </section>
-
-      {error ? <div className="data-warning">Latest refresh failed: {error}</div> : null}
 
       <section className="metric-grid">
         <StatCard
